@@ -1,6 +1,6 @@
 <img src="assets/banner.png" alt="Wongsakorn Pangnampong, Forward Deployed Engineer + AI Engineer, Bangkok, Thailand" width="100%">
 
-AI Engineer working in a **forward-deployed style**: with clients and across data, BI and DevOps teams, from scoping and pitching through to production.
+AI Engineer working in a **forward-deployed style**, from presales to production with data, BI and DevOps teams. Built and pitched a **presales prototype** from a one-line client brief, **helping win follow-on work**.
 
 **[Email](mailto:w.pangnampong@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/wongsakornzz)**
 
