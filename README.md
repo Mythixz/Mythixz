@@ -26,6 +26,35 @@ AI Engineer working in a **forward-deployed style**: with clients and across dat
 
 > **Coming soon:** an open-source LLM Eval project.
 
+### Freelance
+
+**฿400,000+ revenue** from web development projects, Dec 2024 – June 2025
+
+| Project | What I did | Value |
+| :-- | :-- | :-- |
+| **Tourism Platform**<br>From Feb 2025 | Sole full stack developer: booking logic, CMS, CI/CD and staging on Vercel. Next.js, Tailwind CSS. | ~฿250,000 |
+| **C2C Marketplace**<br>From June 2025 | Full stack developer: real-time chat, admin dashboard, user reports and moderation. React, Firebase. | ~฿50,000 |
+
+<details>
+<summary><b>Earlier projects</b>: enterprise, game servers and university</summary>
+<br>
+
+**Enterprise and business**
+- **Bainisys, Thailand customs platform** (Sep – Oct 2024): UX/UI design and frontend for a platform connected to the National Single Window. Blazor, ASP.NET Core, Figma.
+- **[SolidiThai](https://www.solidithai.co.th)** (Mar 2025): official one-page website for a B2B FinTech and security company. WordPress, Elementor.
+
+**Minecraft and game infrastructure**
+- **Melody Minecraft Server** (Dec 2018 – Apr 2019): founder and lead developer. 100–150+ players, ฿50,000+ revenue, custom plugins and NMS server modifications.
+- **KRK Webshop & Game Backend** (May – July 2020): PHP backend for a Minecraft store, integrated with RCON, Query Port and SQL.
+- **Backend for a YouTuber with 5.3M subscribers**: backend setup, encryption, API protocols and real-time user authentication.
+
+**University and personal**
+- **[Pakin-EcomIT](https://github.com/Mythixz/Pakin-EcomIT)** (Nov – Dec 2024): e-commerce web app. ASP.NET Core MVC, Razor, Entity Framework.
+- **[Weather App](https://github.com/Mythixz/vue-weather-check)** (Dec 2024): Vue, TypeScript.
+- **[To-Do List App](https://github.com/Mythixz/vue-TodoList)**: Vue.
+
+</details>
+
 ### Competed at
 
 <img src="assets/competed-at.png" alt="1st of 255 teams, GDG x AMSA Healthcare Hackathon. Honorable Mention, Sony Smart Factory Hackathon, Team Lead. Top 20, Chula LegalTech, Team Lead. Top 50 of 295, AIS JUMP Hackathon, Team Lead. Final round, SCB internship selection." width="100%">
@@ -43,5 +72,35 @@ AI Engineer working in a **forward-deployed style**: with clients and across dat
 - **AWS:** Bedrock Fundamentals
 - **Google Cloud:** RAG with BigQuery, Machine Learning APIs
 - **GDG on Campus:** Co-Lead at KMUTT and Core Team at Chulalongkorn University, 2025–2026
+
+<details>
+<summary><b>Events and meetups</b></summary>
+<br>
+
+**AI and cloud**
+- OpenAI x SCB 10X: From API to Impact, How OpenAI Empowers Startups
+- Say hello to GPT-5 in Copilots, SCBX NEXT TECH and Azure Community
+- IBM Solutions Summit 2025: The Race To Unlock Enterprise AI
+- KBTG Meetup: From Chaos to Clarity
+- Typhoon Community Meetup
+- Windsurf Bangkok Special Session with Matt Bergland
+- Workshop on Azure AI, GitHub Copilot & Trustworthy AI
+- Cloud Ace Google Cloud Business Day
+- Google Cloud Lab 25
+
+**Google and GDG community**
+- Google DevFest Bangkok 2025
+- Google I/O Extended Bangkok
+- GDG on Campus KMUTT: How to Run Reasoning Models Based on Sustainability
+- GDG Chula, KMITL and KMUTT: Jupyter Notebook and Google Colab for Generative AI
+- Google Developer Student Clubs, Chulalongkorn University: 1st Meet
+- Google Summer of Code Info Session, Chulalongkorn University
+
+**Developer and industry**
+- .NET Meetup Thailand
+- Kissflow Citizen Developer Day, with SCG JWD, SCG and VBIX
+- SCG x Young Talent Program: Hell Day Activities
+
+</details>
 
 B.Sc. Applied Computer Science-Multimedia, KMUTT, 2026
