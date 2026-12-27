@@ -26,6 +26,13 @@ AI Engineer working in a **forward-deployed style**, from presales to production
 
 > **Coming soon:** an open-source LLM Eval project.
 
+### Tech stack
+
+<img src="assets/tech-stack.png" alt="Data and AI: Azure OpenAI, LangChain, LangGraph, Databricks, Neo4j, Power BI. Backend: Python, FastAPI, NestJS, ASP.NET Core, PostgreSQL, Prisma. Frontend: TypeScript, React, Next.js, Angular, Vue, Tailwind CSS. Cloud and tools: Azure, Google Cloud, Docker, GitHub Actions, Firebase, Git." width="100%">
+
+**Generative AI** &nbsp; LLM · RAG · AI Agents · Prompt Engineering · pgvector<br>
+**Client delivery** &nbsp; Requirements gathering · Solution design · Presales
+
 ### Freelance
 
 **฿400,000+ revenue** from web development projects, Dec 2024 – June 2025
@@ -54,13 +61,6 @@ AI Engineer working in a **forward-deployed style**, from presales to production
 ### Competed at
 
 <img src="assets/competed-at.png" alt="1st of 255 teams, GDG x AMSA Healthcare Hackathon. Honorable Mention, Sony Smart Factory Hackathon, Team Lead. Top 20, Chula LegalTech, Team Lead. Top 50 of 295, AIS JUMP Hackathon, Team Lead. Final round, SCB internship selection." width="100%">
-
-### Skills
-
-**Generative AI** &nbsp; LLM · RAG · AI Agents · LangChain · LangGraph · Azure OpenAI · pgvector<br>
-**Languages & frameworks** &nbsp; Python · TypeScript · SQL · FastAPI · React · Next.js<br>
-**Cloud & tools** &nbsp; Azure · Docker · CI/CD · PostgreSQL · Databricks · Power BI<br>
-**Client delivery** &nbsp; Requirements gathering · Solution design · Presales
 
 ### Certifications
 
