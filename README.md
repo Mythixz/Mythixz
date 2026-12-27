@@ -12,7 +12,7 @@ AI Engineer working in a **forward-deployed style**, from presales to production
 
 ### Worked with
 
-<img src="assets/worked-with.png" alt="Inteltion: AI Engineer, May 2026 to present. SCG: Software and AI Engineer Intern, extended 6 months. Fastwork: 30+ projects, 20+ repeat clients, 5.0/5 from 18 reviews." width="100%">
+<img src="assets/worked-with.png" alt="Inteltion: AI Engineer, May 2026 to present. SCG: Software and AI Engineer Intern, extended 6 months. Fastwork: 30+ projects, 20+ repeat clients, 5.0/5 rating. Energy company: Forward Deployed Engineer, presales client project. Major Thai bank: Software Engineer, client project. Water tech company: Solution Engineer, independent project." width="100%">
 
 ### Selected work
 
@@ -35,9 +35,7 @@ AI Engineer working in a **forward-deployed style**, from presales to production
 | **Tourism Platform**<br>From Feb 2025 | Sole full stack developer: booking logic, CMS, CI/CD and staging on Vercel. Next.js, Tailwind CSS. | ~฿250,000 |
 | **C2C Marketplace**<br>From June 2025 | Full stack developer: real-time chat, admin dashboard, user reports and moderation. React, Firebase. | ~฿50,000 |
 
-<details>
-<summary><b>Earlier projects</b>: enterprise, game servers and university</summary>
-<br>
+### Earlier projects
 
 **Enterprise and business**
 - **Bainisys, Thailand customs platform** (Sep – Oct 2024): UX/UI design and frontend for a platform connected to the National Single Window. Blazor, ASP.NET Core, Figma.
@@ -53,8 +51,6 @@ AI Engineer working in a **forward-deployed style**, from presales to production
 - **[Weather App](https://github.com/Mythixz/vue-weather-check)** (Dec 2024): Vue, TypeScript.
 - **[To-Do List App](https://github.com/Mythixz/vue-TodoList)**: Vue.
 
-</details>
-
 ### Competed at
 
 <img src="assets/competed-at.png" alt="1st of 255 teams, GDG x AMSA Healthcare Hackathon. Honorable Mention, Sony Smart Factory Hackathon, Team Lead. Top 20, Chula LegalTech, Team Lead. Top 50 of 295, AIS JUMP Hackathon, Team Lead. Final round, SCB internship selection." width="100%">
@@ -66,16 +62,15 @@ AI Engineer working in a **forward-deployed style**, from presales to production
 **Cloud & tools** &nbsp; Azure · Docker · CI/CD · PostgreSQL · Databricks · Power BI<br>
 **Client delivery** &nbsp; Requirements gathering · Solution design · Presales
 
-### Certifications & community
+### Certifications
 
-- **Databricks:** GenAI Fundamentals, AWS Platform Architect
-- **AWS:** Bedrock Fundamentals
-- **Google Cloud:** RAG with BigQuery, Machine Learning APIs
-- **GDG on Campus:** Co-Lead at KMUTT and Core Team at Chulalongkorn University, 2025–2026
+<img src="assets/certifications.png" alt="Databricks: GenAI Fundamentals and AWS Platform Architect. AWS: Bedrock Fundamentals. Google Cloud: RAG with BigQuery and Machine Learning APIs. SCG: Excellent Internship Program 2025 and EIP x YTP 2025 Hell Day." width="100%">
 
-<details>
-<summary><b>Events and meetups</b></summary>
-<br>
+### Community
+
+**GDG on Campus:** Co-Lead at KMUTT and Core Team at Chulalongkorn University, 2025–2026
+
+### Events and meetups
 
 **AI and cloud**
 - OpenAI x SCB 10X: From API to Impact, How OpenAI Empowers Startups
@@ -101,6 +96,6 @@ AI Engineer working in a **forward-deployed style**, from presales to production
 - Kissflow Citizen Developer Day, with SCG JWD, SCG and VBIX
 - SCG x Young Talent Program: Hell Day Activities
 
-</details>
+### Education
 
 B.Sc. Applied Computer Science-Multimedia, KMUTT, 2026
