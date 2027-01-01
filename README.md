@@ -26,7 +26,7 @@ AI Engineer working in a **forward-deployed style**, from presales to production
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/worked-with-mobile-light.png">
   <source media="(max-width: 600px)" srcset="assets/worked-with-mobile.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/worked-with-light.png">
-  <img src="assets/worked-with.png" alt="Inteltion: AI Engineer, May 2026 to present. SCG: Software and AI Engineer Intern, extended 6 months. Fastwork: 30+ projects, 20+ repeat clients, 5.0/5 rating. Energy company: Forward Deployed Engineer, presales client project. Major Thai bank: Software Engineer, client project. Water tech company: Solution Engineer, independent project." width="100%">
+  <img src="assets/worked-with.png" alt="Inteltion: AI Engineer, May 2026 to present. SCG: Software and AI Engineer Intern, extended 6 months. Fastwork: 30+ projects, 20+ repeat clients, 5.0/5 rating. Bangchak: Forward Deployed Engineer, presales client project. Krungsri: Software Engineer, client project. WAVE: Solution Engineer, independent project." width="100%">
 </picture>
 
 ### Selected work
