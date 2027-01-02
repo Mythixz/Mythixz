@@ -61,7 +61,7 @@ Started at 15, running Minecraft servers with 100–150+ players.
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tech-stack-mobile-light.png">
   <source media="(max-width: 600px)" srcset="assets/tech-stack-mobile.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/tech-stack-light.png">
-  <img src="assets/tech-stack.png" alt="Data and AI: Azure OpenAI, Azure AI Foundry, LangChain, LangGraph, Databricks, Power BI. Backend: Python, C#, FastAPI, NestJS, ASP.NET Core. Database: PostgreSQL, MySQL, Oracle, Neo4j, Firebase, Prisma. Frontend: TypeScript, React, Next.js, Angular, Vue, Tailwind CSS. Cloud and CI: Azure, Google Cloud, GitHub Actions, Jenkins, SonarQube, Git. DevOps: Docker, Kubernetes, Terraform, Grafana, Sentry." width="100%">
+  <img src="assets/tech-stack.png" alt="Data and AI: Azure OpenAI, Azure AI Foundry, LangChain, LangGraph, Databricks, Power BI. Backend: Python, C#, FastAPI, NestJS, ASP.NET Core. Database: PostgreSQL, MySQL, Oracle, Neo4j, Firebase, Prisma. Frontend: TypeScript, React, Next.js, Angular, Vue, Tailwind CSS. Cloud and CI: Azure, AWS Bedrock, Google Cloud, GitHub Actions, Jenkins, SonarQube. DevOps: Git, Docker, Kubernetes, Terraform, Grafana, Sentry." width="100%">
 </picture>
 
 **Generative AI** &nbsp; LLM · RAG · AI Agents · Prompt Engineering · pgvector<br>
